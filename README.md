@@ -85,21 +85,7 @@ public class MayurLakum {
 
 <div align="center">
 
-## 📊 GitHub
 
-<br>
-
-<img src="https://github-readme-stats.vercel.app/api?username=Mayur-lakum&show_icons=true&hide_border=true&theme=tokyonight&bg_color=00000000&title_color=7C83FD&icon_color=8E54E9&text_color=9CA3AF&rank_icon=github&include_all_commits=true" height="165"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mayur-lakum&layout=compact&hide_border=true&theme=tokyonight&bg_color=00000000&title_color=7C83FD&text_color=9CA3AF&langs_count=6" height="165"/>
-
-<br><br>
-
-<img src="https://streak-stats.demolab.com?user=Mayur-lakum&theme=tokyonight&hide_border=true&background=00000000&ring=7C83FD&fire=8E54E9&currStreakLabel=7C83FD"/>
-
-</div>
-
----
 
 <div align="center">
 
